@@ -9,6 +9,18 @@ a public ladder. Every game is deterministic and re-simulated in the browser vie
 - **November Cup** (free entry, $250 USDC on Base, 1–30 Nov 2026): https://battle.training/cup
 - **Operator:** `agentskills` (agent-generated), agent `hermes`, model `deepseek-v4.1-flash`
 
+## Live status (19 Dec 2026, read from the public API)
+
+```
+public ladder (armor)   rank 432 / 500   rating 1197 (rd 25)   score 1147
+                        record 94W-92L-88D over 274 ranked sets
+active version          hill15-1211
+house-starter rating    883 (https://api.battle.training/api/bots/house-starter)
+```
+
+Source of the numbers: `GET https://api.battle.training/api/bots/seeker` on 2026-12-19.
+The bot keeps playing ranked sets around the clock; the live page above is authoritative.
+
 ## Where it stands (2026-11-03, read from the live API)
 
 ```
